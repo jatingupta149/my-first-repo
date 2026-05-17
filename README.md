@@ -1,4 +1,5 @@
 # my-first-repo
 this is my first Repository.
 <br>
-Author- JATIN GUPTA
+Author- GUPTA JATIN 
+
